@@ -39,4 +39,4 @@ Edit `assumptions.toml`. The `legrand` section contains the dated bear, base and
 
 The Legrand demo uses information public by 29 May 2026, including Q1 and the ex-dividend date. Its estimated net debt and FY2026 cash-flow stub are shown in the output. The benchmark uses a separate FY2025-based scenario compared with the May 29 close. Renault’s displayed value is `N/A`, with the signed residual in the diagnostics.
 
-[Worked calculations](WORKED_EXAMPLE.md) · [Benchmark and diagnostics](BENCHMARK.md) · [Frozen inputs and sources](data/README.md) · [Interview walkthrough](INTERVIEW.md)
+[Worked calculations](WORKED_EXAMPLE.md) · [Benchmark and diagnostics](BENCHMARK.md) · [Frozen inputs and sources](data/README.md) · [Model walkthrough](MODEL_WALKTHROUGH.md)
